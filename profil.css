@@ -1,0 +1,56 @@
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+  /* Header style */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #a09aa9;
+    padding: 10px 20px;
+    color: rgb(255, 255, 255);
+  }
+  /* Logo */
+  .logo {
+    font-style: italic;
+    font-weight: bold;
+  }
+   nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 800;
+  }
+
+
+body.profile-page .intro {
+  display: flex;
+  align-items: center;
+  padding: 40px;
+  background-color: #f2f2f2;
+}
+
+body.profile-page .foto {
+  width: 200px;
+  height: 250px;
+  background-color: #ddd;
+  margin-right: 30px;
+}
+.foto img {
+  width: 200px;
+  height: 250px;
+  object-fit: cover; /* biar fotonya proporsional */
+  border-radius: 8px; /* opsional: sudut melengkung */
+}
+
+body.profile-page .deskripsi h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+body.profile-page .deskripsi p {
+  font-size: 16px;
+  font-family: 'Courier New', monospace;
+}
+

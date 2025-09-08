@@ -1,0 +1,74 @@
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+  /* Header style */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #a09aa9;
+    padding: 10px 20px;
+    color: rgb(255, 255, 255);
+  }
+  /* Logo */
+  .logo {
+    font-style: italic;
+    font-weight: bold;
+  }
+  /* Navigation */
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 800;
+  }
+
+  /* Large beige section */
+  .beige-section {
+    background: #fff2ce;
+    height: 250px;
+    size: 10px;
+    object-fit: cover; /* biar fotonya proporsional */
+    border-radius: 8px; /* opsional: sudut melengkung */
+}
+  
+
+  /* Four colored blocks container */
+  .color-container {
+    display: flex;
+    height: 300px;
+  }
+
+  /* Individual colored blocks */
+  .color-yellow {
+    background: rgb(238, 190, 236);
+    flex: 1;
+  }
+  .color-brown {
+    background:  rgb(238, 190, 236);
+    flex: 1;
+  }
+  .color-blue {
+    background:  rgb(238, 190, 236);
+    flex: 1;
+  }
+  .color-green {
+    background: rgb(238, 190, 236);
+    flex: 1;
+  }
+
+  /* Large blue section */
+  .blue-section {
+    background: #bdd4e8;
+    height: 300px;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  /* Thin horizontal strip at bottom */
+  .bottom-strip {
+    background: #7f7a9b;
+    height: 15px;
+  }
+
+
